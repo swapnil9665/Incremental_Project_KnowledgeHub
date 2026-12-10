@@ -28,7 +28,7 @@ def load_documents():
 
                 page.metadata["source_type"] = source_type
                 page.metadata["source"] = file_path.name
-                
+
 
             documents.extend(pages)
 
