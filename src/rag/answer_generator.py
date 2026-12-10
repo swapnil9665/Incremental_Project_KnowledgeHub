@@ -11,7 +11,7 @@ load_dotenv(PROJECT_FOLDER / ".env")
 
 class RAGAnswer(BaseModel):
     answer: str = Field(description="Answer based only on the context.")
-    abstained: bool = Field(description="Whether the context is insufficient.")
+    
 
 
 llm = ChatGoogleGenerativeAI(
