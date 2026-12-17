@@ -1,0 +1,122 @@
+2026-12-17 15:38:48,658 | INFO | knowledgehub.langgraph | START | Node=load_claim | Claim=CLM-1004
+2026-12-17 15:38:48,664 | INFO | knowledgehub.langgraph | SUCCESS | Node=load_claim | Claim=CLM-1004 | Duration=0.0059s
+2026-12-17 15:38:48,668 | INFO | knowledgehub.langgraph | START | Node=check_policy | Claim=CLM-1004
+2026-12-17 15:38:48,676 | INFO | knowledgehub.langgraph | SUCCESS | Node=check_policy | Claim=CLM-1004 | Duration=0.0075s
+2026-12-17 15:38:48,678 | INFO | knowledgehub.langgraph | START | Node=retrieve_evidence | Claim=CLM-1004
+2026-12-17 15:38:52,873 | INFO | knowledgehub.langgraph | SUCCESS | Node=retrieve_evidence | Claim=CLM-1004 | Duration=4.1951s
+2026-12-17 15:38:52,874 | INFO | knowledgehub.langgraph | START | Node=calculate_estimate | Claim=CLM-1004
+2026-12-17 15:38:52,876 | INFO | knowledgehub.langgraph | SUCCESS | Node=calculate_estimate | Claim=CLM-1004 | Duration=0.0022s
+2026-12-17 15:38:52,878 | INFO | knowledgehub.langgraph | START | Node=prepare_assessment | Claim=CLM-1004
+2026-12-17 15:38:52,878 | INFO | knowledgehub.langgraph | SUCCESS | Node=prepare_assessment | Claim=CLM-1004 | Duration=0.0002s
+2026-12-17 15:38:52,880 | INFO | knowledgehub.langgraph | START | Node=specialist_supervisor | Claim=CLM-1004
+2026-12-17 15:38:52,880 | INFO | knowledgehub.langgraph | SUCCESS | Node=specialist_supervisor | Claim=CLM-1004 | Duration=0.0002s
+2026-12-17 15:38:52,882 | INFO | knowledgehub.langgraph | START | Node=evidence_specialist | Claim=CLM-1004
+2026-12-17 15:38:52,885 | INFO | knowledgehub.langgraph | START | Node=policy_specialist | Claim=CLM-1004
+2026-12-17 15:38:54,751 | INFO | knowledgehub.langgraph | SUCCESS | Node=evidence_specialist | Claim=CLM-1004 | Duration=1.8686s
+2026-12-17 15:39:13,470 | INFO | knowledgehub.langgraph | SUCCESS | Node=policy_specialist | Claim=CLM-1004 | Duration=20.5845s
+2026-12-17 15:39:13,472 | INFO | knowledgehub.langgraph | START | Node=assessment_coordinator | Claim=CLM-1004
+2026-12-17 15:39:13,473 | INFO | knowledgehub.langgraph | SUCCESS | Node=assessment_coordinator | Claim=CLM-1004 | Duration=0.0009s
+2026-12-17 15:39:13,476 | INFO | knowledgehub.langgraph | START | Node=set_assessment_status | Claim=CLM-1004
+2026-12-17 15:39:13,476 | INFO | knowledgehub.langgraph | SUCCESS | Node=set_assessment_status | Claim=CLM-1004 | Duration=0.0004s
+2026-12-17 15:39:27,643 | INFO | knowledgehub.langgraph | START | Node=load_claim | Claim=CLM-1004
+2026-12-17 15:39:27,645 | INFO | knowledgehub.langgraph | SUCCESS | Node=load_claim | Claim=CLM-1004 | Duration=0.0022s
+2026-12-17 15:39:27,647 | INFO | knowledgehub.langgraph | START | Node=check_policy | Claim=CLM-1004
+2026-12-17 15:39:27,650 | INFO | knowledgehub.langgraph | SUCCESS | Node=check_policy | Claim=CLM-1004 | Duration=0.0030s
+2026-12-17 15:39:27,651 | INFO | knowledgehub.langgraph | START | Node=retrieve_evidence | Claim=CLM-1004
+2026-12-17 15:39:31,607 | INFO | knowledgehub.langgraph | SUCCESS | Node=retrieve_evidence | Claim=CLM-1004 | Duration=3.9554s
+2026-12-17 15:39:31,608 | INFO | knowledgehub.langgraph | START | Node=calculate_estimate | Claim=CLM-1004
+2026-12-17 15:39:31,610 | INFO | knowledgehub.langgraph | SUCCESS | Node=calculate_estimate | Claim=CLM-1004 | Duration=0.0024s
+2026-12-17 15:39:31,611 | INFO | knowledgehub.langgraph | START | Node=prepare_assessment | Claim=CLM-1004
+2026-12-17 15:39:31,611 | INFO | knowledgehub.langgraph | SUCCESS | Node=prepare_assessment | Claim=CLM-1004 | Duration=0.0002s
+2026-12-17 15:39:31,612 | INFO | knowledgehub.langgraph | START | Node=specialist_supervisor | Claim=CLM-1004
+2026-12-17 15:39:31,613 | INFO | knowledgehub.langgraph | SUCCESS | Node=specialist_supervisor | Claim=CLM-1004 | Duration=0.0001s
+2026-12-17 15:39:31,614 | INFO | knowledgehub.langgraph | START | Node=evidence_specialist | Claim=CLM-1004
+2026-12-17 15:39:31,618 | INFO | knowledgehub.langgraph | START | Node=policy_specialist | Claim=CLM-1004
+2026-12-17 15:39:33,456 | INFO | knowledgehub.langgraph | SUCCESS | Node=evidence_specialist | Claim=CLM-1004 | Duration=1.8416s
+2026-12-17 15:39:33,640 | INFO | knowledgehub.langgraph | SUCCESS | Node=policy_specialist | Claim=CLM-1004 | Duration=2.0218s
+2026-12-17 15:39:33,642 | INFO | knowledgehub.langgraph | START | Node=assessment_coordinator | Claim=CLM-1004
+2026-12-17 15:39:33,642 | INFO | knowledgehub.langgraph | SUCCESS | Node=assessment_coordinator | Claim=CLM-1004 | Duration=0.0005s
+2026-12-17 15:39:33,643 | INFO | knowledgehub.langgraph | START | Node=set_assessment_status | Claim=CLM-1004
+2026-12-17 15:39:33,644 | INFO | knowledgehub.langgraph | SUCCESS | Node=set_assessment_status | Claim=CLM-1004 | Duration=0.0002s
+2026-12-17 15:39:33,663 | INFO | knowledgehub.langgraph | START | Node=load_claim | Claim=CLM-1004
+2026-12-17 15:39:33,666 | INFO | knowledgehub.langgraph | SUCCESS | Node=load_claim | Claim=CLM-1004 | Duration=0.0028s
+2026-12-17 15:39:33,668 | INFO | knowledgehub.langgraph | START | Node=check_policy | Claim=CLM-1004
+2026-12-17 15:39:33,673 | INFO | knowledgehub.langgraph | SUCCESS | Node=check_policy | Claim=CLM-1004 | Duration=0.0043s
+2026-12-17 15:39:33,674 | INFO | knowledgehub.langgraph | START | Node=retrieve_evidence | Claim=CLM-1004
+2026-12-17 15:39:37,917 | INFO | knowledgehub.langgraph | SUCCESS | Node=retrieve_evidence | Claim=CLM-1004 | Duration=4.2435s
+2026-12-17 15:39:37,919 | INFO | knowledgehub.langgraph | START | Node=calculate_estimate | Claim=CLM-1004
+2026-12-17 15:39:37,922 | INFO | knowledgehub.langgraph | SUCCESS | Node=calculate_estimate | Claim=CLM-1004 | Duration=0.0029s
+2026-12-17 15:39:37,924 | INFO | knowledgehub.langgraph | START | Node=prepare_assessment | Claim=CLM-1004
+2026-12-17 15:39:37,924 | INFO | knowledgehub.langgraph | SUCCESS | Node=prepare_assessment | Claim=CLM-1004 | Duration=0.0007s
+2026-12-17 15:39:37,926 | INFO | knowledgehub.langgraph | START | Node=specialist_supervisor | Claim=CLM-1004
+2026-12-17 15:39:37,926 | INFO | knowledgehub.langgraph | SUCCESS | Node=specialist_supervisor | Claim=CLM-1004 | Duration=0.0003s
+2026-12-17 15:39:37,929 | INFO | knowledgehub.langgraph | START | Node=evidence_specialist | Claim=CLM-1004
+2026-12-17 15:39:37,930 | INFO | knowledgehub.langgraph | START | Node=policy_specialist | Claim=CLM-1004
+2026-12-17 15:39:39,385 | INFO | knowledgehub.langgraph | SUCCESS | Node=evidence_specialist | Claim=CLM-1004 | Duration=1.4563s
+2026-12-17 15:39:39,995 | INFO | knowledgehub.langgraph | SUCCESS | Node=policy_specialist | Claim=CLM-1004 | Duration=2.0649s
+2026-12-17 15:39:39,996 | INFO | knowledgehub.langgraph | START | Node=assessment_coordinator | Claim=CLM-1004
+2026-12-17 15:39:39,997 | INFO | knowledgehub.langgraph | SUCCESS | Node=assessment_coordinator | Claim=CLM-1004 | Duration=0.0007s
+2026-12-17 15:39:39,998 | INFO | knowledgehub.langgraph | START | Node=set_assessment_status | Claim=CLM-1004
+2026-12-17 15:39:39,999 | INFO | knowledgehub.langgraph | SUCCESS | Node=set_assessment_status | Claim=CLM-1004 | Duration=0.0004s
+2026-12-17 15:39:40,013 | INFO | knowledgehub.langgraph | START | Node=load_claim | Claim=CLM-9999
+2026-12-17 15:39:40,016 | INFO | knowledgehub.langgraph | SUCCESS | Node=load_claim | Claim=CLM-9999 | Duration=0.0031s
+2026-12-17 15:39:40,029 | INFO | knowledgehub.langgraph | START | Node=load_claim | Claim=CLM-1005
+2026-12-17 15:39:40,032 | INFO | knowledgehub.langgraph | SUCCESS | Node=load_claim | Claim=CLM-1005 | Duration=0.0030s
+2026-12-17 15:39:40,034 | INFO | knowledgehub.langgraph | START | Node=check_policy | Claim=CLM-1005
+2026-12-17 15:39:40,038 | INFO | knowledgehub.langgraph | SUCCESS | Node=check_policy | Claim=CLM-1005 | Duration=0.0035s
+2026-12-17 15:39:40,039 | INFO | knowledgehub.langgraph | START | Node=retrieve_evidence | Claim=CLM-1005
+2026-12-17 15:39:46,118 | INFO | knowledgehub.langgraph | SUCCESS | Node=retrieve_evidence | Claim=CLM-1005 | Duration=6.0797s
+2026-12-17 15:39:46,120 | INFO | knowledgehub.langgraph | START | Node=calculate_estimate | Claim=CLM-1005
+2026-12-17 15:39:46,124 | INFO | knowledgehub.langgraph | SUCCESS | Node=calculate_estimate | Claim=CLM-1005 | Duration=0.0036s
+2026-12-17 15:39:46,127 | INFO | knowledgehub.langgraph | START | Node=prepare_assessment | Claim=CLM-1005
+2026-12-17 15:39:46,127 | INFO | knowledgehub.langgraph | SUCCESS | Node=prepare_assessment | Claim=CLM-1005 | Duration=0.0007s
+2026-12-17 15:39:46,133 | INFO | knowledgehub.langgraph | START | Node=specialist_supervisor | Claim=CLM-1005
+2026-12-17 15:39:46,133 | INFO | knowledgehub.langgraph | SUCCESS | Node=specialist_supervisor | Claim=CLM-1005 | Duration=0.0007s
+2026-12-17 15:39:46,138 | INFO | knowledgehub.langgraph | START | Node=evidence_specialist | Claim=CLM-1005
+2026-12-17 15:39:46,156 | INFO | knowledgehub.langgraph | START | Node=policy_specialist | Claim=CLM-1005
+2026-12-17 15:39:47,870 | INFO | knowledgehub.langgraph | SUCCESS | Node=evidence_specialist | Claim=CLM-1005 | Duration=1.7317s
+2026-12-17 15:39:54,118 | INFO | knowledgehub.langgraph | SUCCESS | Node=policy_specialist | Claim=CLM-1005 | Duration=7.9624s
+2026-12-17 15:39:54,120 | INFO | knowledgehub.langgraph | START | Node=assessment_coordinator | Claim=CLM-1005
+2026-12-17 15:39:54,120 | INFO | knowledgehub.langgraph | SUCCESS | Node=assessment_coordinator | Claim=CLM-1005 | Duration=0.0006s
+2026-12-17 15:39:54,122 | INFO | knowledgehub.langgraph | START | Node=set_assessment_status | Claim=CLM-1005
+2026-12-17 15:39:54,122 | INFO | knowledgehub.langgraph | SUCCESS | Node=set_assessment_status | Claim=CLM-1005 | Duration=0.0002s
+2026-12-17 15:39:54,138 | INFO | knowledgehub.langgraph | START | Node=load_claim | Claim=CLM-1003
+2026-12-17 15:39:54,141 | INFO | knowledgehub.langgraph | SUCCESS | Node=load_claim | Claim=CLM-1003 | Duration=0.0027s
+2026-12-17 15:39:54,142 | INFO | knowledgehub.langgraph | START | Node=check_policy | Claim=CLM-1003
+2026-12-17 15:39:54,148 | INFO | knowledgehub.langgraph | SUCCESS | Node=check_policy | Claim=CLM-1003 | Duration=0.0054s
+2026-12-17 15:39:54,149 | INFO | knowledgehub.langgraph | START | Node=retrieve_evidence | Claim=CLM-1003
+2026-12-17 15:39:59,188 | INFO | knowledgehub.langgraph | SUCCESS | Node=retrieve_evidence | Claim=CLM-1003 | Duration=5.0391s
+2026-12-17 15:39:59,189 | INFO | knowledgehub.langgraph | START | Node=calculate_estimate | Claim=CLM-1003
+2026-12-17 15:39:59,192 | INFO | knowledgehub.langgraph | SUCCESS | Node=calculate_estimate | Claim=CLM-1003 | Duration=0.0027s
+2026-12-17 15:39:59,194 | INFO | knowledgehub.langgraph | START | Node=prepare_assessment | Claim=CLM-1003
+2026-12-17 15:39:59,194 | INFO | knowledgehub.langgraph | SUCCESS | Node=prepare_assessment | Claim=CLM-1003 | Duration=0.0003s
+2026-12-17 15:39:59,196 | INFO | knowledgehub.langgraph | START | Node=specialist_supervisor | Claim=CLM-1003
+2026-12-17 15:39:59,196 | INFO | knowledgehub.langgraph | SUCCESS | Node=specialist_supervisor | Claim=CLM-1003 | Duration=0.0003s
+2026-12-17 15:39:59,199 | INFO | knowledgehub.langgraph | START | Node=evidence_specialist | Claim=CLM-1003
+2026-12-17 15:39:59,199 | INFO | knowledgehub.langgraph | START | Node=policy_specialist | Claim=CLM-1003
+2026-12-17 15:40:46,388 | INFO | knowledgehub.langgraph | SUCCESS | Node=policy_specialist | Claim=CLM-1003 | Duration=47.1889s
+2026-12-17 15:41:25,390 | INFO | knowledgehub.langgraph | SUCCESS | Node=evidence_specialist | Claim=CLM-1003 | Duration=86.1915s
+2026-12-17 15:41:25,393 | INFO | knowledgehub.langgraph | START | Node=assessment_coordinator | Claim=CLM-1003
+2026-12-17 15:41:25,394 | INFO | knowledgehub.langgraph | SUCCESS | Node=assessment_coordinator | Claim=CLM-1003 | Duration=0.0009s
+2026-12-17 15:41:25,396 | INFO | knowledgehub.langgraph | START | Node=set_assessment_status | Claim=CLM-1003
+2026-12-17 15:41:25,397 | INFO | knowledgehub.langgraph | SUCCESS | Node=set_assessment_status | Claim=CLM-1003 | Duration=0.0006s
+2026-12-17 15:41:25,433 | INFO | knowledgehub.langgraph | START | Node=load_claim | Claim=CLM-1004
+2026-12-17 15:41:25,442 | INFO | knowledgehub.langgraph | SUCCESS | Node=load_claim | Claim=CLM-1004 | Duration=0.0089s
+2026-12-17 15:41:25,446 | INFO | knowledgehub.langgraph | START | Node=check_policy | Claim=CLM-1004
+2026-12-17 15:41:25,455 | INFO | knowledgehub.langgraph | SUCCESS | Node=check_policy | Claim=CLM-1004 | Duration=0.0091s
+2026-12-17 15:41:25,458 | INFO | knowledgehub.langgraph | START | Node=retrieve_evidence | Claim=CLM-1004
+2026-12-17 15:41:25,459 | INFO | knowledgehub.langgraph | SUCCESS | Node=retrieve_evidence | Claim=CLM-1004 | Duration=0.0007s
+2026-12-17 15:41:25,463 | INFO | knowledgehub.langgraph | START | Node=calculate_estimate | Claim=CLM-1004
+2026-12-17 15:41:25,468 | INFO | knowledgehub.langgraph | SUCCESS | Node=calculate_estimate | Claim=CLM-1004 | Duration=0.0049s
+2026-12-17 15:41:25,471 | INFO | knowledgehub.langgraph | START | Node=prepare_assessment | Claim=CLM-1004
+2026-12-17 15:41:25,472 | INFO | knowledgehub.langgraph | SUCCESS | Node=prepare_assessment | Claim=CLM-1004 | Duration=0.0012s
+2026-12-17 15:41:25,477 | INFO | knowledgehub.langgraph | START | Node=specialist_supervisor | Claim=CLM-1004
+2026-12-17 15:41:25,478 | INFO | knowledgehub.langgraph | SUCCESS | Node=specialist_supervisor | Claim=CLM-1004 | Duration=0.0008s
+2026-12-17 15:41:25,483 | INFO | knowledgehub.langgraph | START | Node=evidence_specialist | Claim=CLM-1004
+2026-12-17 15:41:25,485 | INFO | knowledgehub.langgraph | SUCCESS | Node=evidence_specialist | Claim=CLM-1004 | Duration=0.0022s
+2026-12-17 15:41:25,488 | INFO | knowledgehub.langgraph | START | Node=policy_specialist | Claim=CLM-1004
+2026-12-17 15:41:25,489 | INFO | knowledgehub.langgraph | SUCCESS | Node=policy_specialist | Claim=CLM-1004 | Duration=0.0011s
+2026-12-17 15:41:25,494 | INFO | knowledgehub.langgraph | START | Node=assessment_coordinator | Claim=CLM-1004
+2026-12-17 15:41:25,495 | INFO | knowledgehub.langgraph | SUCCESS | Node=assessment_coordinator | Claim=CLM-1004 | Duration=0.0011s
+2026-12-17 15:41:25,499 | INFO | knowledgehub.langgraph | START | Node=set_assessment_status | Claim=CLM-1004
+2026-12-17 15:41:25,500 | INFO | knowledgehub.langgraph | SUCCESS | Node=set_assessment_status | Claim=CLM-1004 | Duration=0.0005s

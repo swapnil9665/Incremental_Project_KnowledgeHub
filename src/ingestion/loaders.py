@@ -24,12 +24,13 @@ def load_documents():
             print(f"Loading document: {file_path}")
             loader = PyPDFLoader(str(file_path))
             pages = loader.load()
+
             for page in pages:
 
                 page.metadata["source_type"] = source_type
                 page.metadata["source"] = file_path.name
 
-
             documents.extend(pages)
 
     return documents
+

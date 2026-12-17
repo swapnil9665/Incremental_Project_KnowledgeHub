@@ -37,11 +37,10 @@ def index_documents(chunks):
 
         # ChromaDB does not accept None metadata values.
         metadata = {
-        key: value
-        for key, value in chunk.metadata.items()
-        if value is not None
-        }    
-
+            key: value
+            for key, value in chunk.metadata.items()
+            if value is not None
+        }
         metadata["chunk_id"] = chunk_id
 
         documents.append(
@@ -76,27 +75,3 @@ def get_vector_store():
     )
 
     return vector_store
-
-
-
-if __name__ == "__main__":
-
-    vector_store = get_vector_store()
-
-    # Check total number of stored chunks
-    count = vector_store._collection.count()
-
-    print("Total chunks stored:", count)
-
-    # Retrieve stored documents
-    results = vector_store.get(
-        include=["documents", "metadatas"]
-    )
-
-    for i, (doc, metadata) in enumerate(
-        zip(results["documents"], results["metadatas"]),
-        start=1
-    ):
-        print(f"\nDocument {i}")
-        print("Content:", doc)
-        print("Metadata:", metadata)
