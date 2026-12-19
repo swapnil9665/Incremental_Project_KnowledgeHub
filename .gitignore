@@ -1,11 +1,39 @@
+# .env
+# __pycache__/
+# .pytest_cache/
+# .ipynb_checkpoints/
+# storage/chroma_db/
+# storage/cache/
+# storage/checkpoints/
+# *.db
+# /data
+# .venv
+# storage/chroma_db/
+
+# Environment variables
 .env
+.env.*
+
+# Python virtual environments
+env/
+.venv/
+venv/
+
+# Python cache
 __pycache__/
+*.py[cod]
 .pytest_cache/
 .ipynb_checkpoints/
+
+# Database files
+*.db
+
+# Storage
 storage/chroma_db/
 storage/cache/
 storage/checkpoints/
-*.db
-/data
-.venv
-storage/chroma_db/
+
+# Data
+/data/
+
+# Other
