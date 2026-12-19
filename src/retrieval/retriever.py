@@ -32,12 +32,13 @@ def retrieve_documents(question, role=None):
         top_k=5,
         allowed_access=allowed_access
     )
-
+    
     results = reciprocal_rank_fusion(
         dense_results,
         bm25_results,
         k=60,
         top_k=8
     )
+    # results  = dense_search(question,top_k=8,allowed_access=allowed_access)
 
     return results
